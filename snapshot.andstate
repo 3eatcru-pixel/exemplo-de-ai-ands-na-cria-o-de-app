@@ -1,0 +1,10 @@
+{
+  "timestamp": "2026-06-27T09:22:45.435Z",
+  "state": {
+    "current_state.md": "# Estado Atual do Projeto\n\n<!-- ANDS_META\n{\n  \"version\": \"0.1.5\",\n  \"status\": \"development\",\n  \"phase\": \"alpha-features\"\n}\n-->\n\nA BeatCru Engine está em desenvolvimento alfa. \nHoje finalizamos a implementação do sistema de histórico de comandos (Undo/Redo via `CommandHistory` e `TileBatchCommand`) e adicionamos o exportador web/HTML5 standalone (`WebExporter`).\nNa sequência, implementamos um motor avançado de Partículas via GPU (shader de vértices processando vida útil e cinemática), junto com um Sistema de UI nativo (sem depender de DOM HTML, com botões, caixas de texto, tracking de hover/click interligado ao InputState).\nPor fim, integramos o suporte completo a Gamepads na classe `InputState` (Lendo Eixos e Botões nativos) e atualizamos o motor de Física para rodar colisões poligonais avançadas (usando SAT - Separating Axis Theorem) com renderização visual de debug.\nNesta última etapa, foi adicionado suporte a **Multi-touch** nativo para telas de toque e também a **Exportação para Android** encapsulada (Capacitor/ZIP via JSZip) disponível diretamente da Toolbar do Editor.\nE finalmente, a API física foi concluída integrando **Física de Corpo Rígido Avançada** interligada ao algorimo SAT com cálculo de Minimum Translation Vector, aplicando vetores de Impulso (transferência de momento), fricção e restituição elástica (bouncing) entre instâncias da ECS.\n\nA comunicação Engine/Editor continua operando via `EventBus` de maneira perfeitamente desacoplada.\n\nPróximos passos imediatos:\n- Editor e Sistema de UI avançado (Canvas-based)."
+  },
+  "knowledge": {
+    "architecture.md": "# Decisões de Arquitetura\n\n<!-- ANDS_META\n{\n  \"domain\": \"architecture\",\n  \"author\": \"AI\"\n}\n-->\n\nRegras do projeto."
+  },
+  "workflow": {}
+}

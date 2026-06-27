@@ -1,0 +1,45 @@
+/* You can add global styles to this file, and also import other style files */
+@import url("https://fonts.googleapis.com/icon?family=Material+Icons");
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap");
+@import "tailwindcss";
+
+@theme {
+  --font-sans: 'Inter', ui-sans-serif, system-ui, sans-serif;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background-color: #0F0F11;
+  color: #A1A1AA;
+}
+
+.grid-bg {
+  background-image: linear-gradient(to right, #1A1A1E 1px, transparent 1px),
+                    linear-gradient(to bottom, #1A1A1E 1px, transparent 1px);
+  background-size: 32px 32px;
+}
+
+.node-active {
+  background-color: #27272A;
+  color: #FFFFFF;
+}
+
+.input-dark {
+  background-color: #18181B;
+  border: 1px solid #27272A;
+  padding: 4px 8px;
+  border-radius: 4px;
+  font-size: 12px;
+  width: 100%;
+}
+
+.label-caps {
+  font-size: 10px;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  font-weight: 600;
+  color: #71717A;
+  margin-bottom: 4px;
+}

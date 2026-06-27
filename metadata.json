@@ -1,0 +1,8 @@
+{
+  "name": "ANDS Studio (Reference Implementation)",
+  "description": "ANDS Studio é a implementação de referência oficial do AI-Native Development Standard (ANDS) integrada à BeatCru Engine, oferecendo um workspace visual e persistência semântica e cognitiva para o desenvolvimento de software por agentes de IA e engenheiros humanos de forma transparente.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

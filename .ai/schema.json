@@ -1,0 +1,15 @@
+{
+  "state": {
+    "required": [
+      "version",
+      "status",
+      "phase"
+    ]
+  },
+  "knowledge": {
+    "required": [
+      "domain",
+      "author"
+    ]
+  }
+}
